@@ -1,0 +1,6 @@
+query Statistics {
+	statistics {
+		cases
+		contracts
+	}
+}

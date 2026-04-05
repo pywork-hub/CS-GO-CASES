@@ -1,0 +1,74 @@
+.header {
+	background-color: #1b1c24;
+}
+.wrapper {
+	@apply flex items-center;
+	height: 95px;
+}
+.logo {
+	margin-right: 22px;
+
+	> svg {
+		min-width: 190px;
+		max-width: 190px;
+	}
+}
+.mobile {
+	@apply hidden;
+}
+
+@media (max-width: 1200px) {
+	.wrapper {
+		height: 82px;
+	}
+	.logo > svg {
+		min-width: 160px;
+		max-width: 160px;
+	}
+}
+
+@media (max-width: 900px) {
+	.wrapper {
+		height: 68px;
+	}
+	.logo > svg {
+		min-width: 140px;
+		max-width: 140px;
+	}
+}
+
+@media (max-width: 750px) {
+	.wrapper {
+		height: 62px;
+	}
+	.logo {
+		@apply hidden;
+	}
+	.mobile {
+		@apply block mr-4;
+		min-width: 25px;
+		max-width: 25px;
+	}
+}
+
+@media (max-width: 600px) {
+	.mobile {
+		@apply mr-3;
+	}
+}
+
+@media (max-width: 530px) {
+	.social {
+		@apply hidden;
+	}
+}
+
+@media (max-width: 420px) {
+	.wrapper {
+		height: 55px;
+	}
+	.mobile {
+		min-width: 20px;
+		max-width: 20px;
+	}
+}

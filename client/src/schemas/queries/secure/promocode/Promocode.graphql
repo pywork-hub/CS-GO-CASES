@@ -1,0 +1,6 @@
+query Promocode($code: String!) {
+	promocode(code: $code) {
+		code
+		bonus
+	}
+}

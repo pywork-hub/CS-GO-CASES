@@ -1,0 +1,127 @@
+.section {
+	@apply py-16;
+}
+.heading {
+	@apply mb-8 font-bold flex items-center gap-4;
+	font-size: 32px;
+
+	> svg {
+		@apply w-8 h-8 fill-white;
+	}
+}
+.fill {
+	@apply flex items-start;
+}
+.payments,
+.box {
+	@apply w-1/2;
+}
+.payments {
+	@apply flex flex-wrap gap-1.5 pr-8;
+}
+.payment {
+	max-width: calc(100% / 4 - 5px);
+}
+.box {
+	@apply pl-8 border-l flex flex-col gap-5;
+	border-left-color: #252530;
+}
+
+@media (max-width: 1600px) {
+	.heading {
+		font-size: 27px;
+		margin-bottom: 25px;
+
+		> svg {
+			@apply w-7 h-7;
+		}
+	}
+	.box {
+		@apply pl-7;
+	}
+	.payments {
+		@apply pr-7;
+	}
+}
+
+@media (max-width: 1400px) {
+	.payment {
+		max-width: calc(100% / 3 - 5px);
+	}
+}
+
+@media (max-width: 1200px) {
+	.section {
+		@apply py-14;
+	}
+	.heading {
+		@apply gap-3;
+		font-size: 22px;
+		margin-bottom: 22px;
+
+		> svg {
+			@apply w-6 h-6;
+		}
+	}
+	.fill,
+	.box {
+		@apply gap-4;
+	}
+	.fill {
+		@apply flex-col;
+	}
+	.payments,
+	.box {
+		@apply w-full;
+	}
+	.payments {
+		@apply pr-0;
+	}
+	.box {
+		@apply pl-0 border-0;
+	}
+	.payment {
+		max-width: calc(20% - 5px);
+	}
+}
+
+@media (max-width: 900px) {
+	.section {
+		@apply py-12;
+	}
+	.heading {
+		font-size: 18px;
+		margin-bottom: 18px;
+
+		> svg {
+			width: 22px;
+			height: 22px;
+		}
+	}
+	.payment {
+		max-width: calc(25% - 5px);
+	}
+}
+
+@media (max-width: 600px) {
+	.section {
+		@apply py-8;
+	}
+	.heading {
+		@apply gap-2;
+		font-size: 15px;
+		margin-bottom: 15px;
+
+		> svg {
+			width: 18px;
+			height: 18px;
+		}
+	}
+	.fill,
+	.box {
+		@apply gap-3;
+	}
+	.payment {
+		max-width: calc(100% / 3 - 4px);
+	}
+}

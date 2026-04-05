@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+a {
+	@apply inline-block;
+}
+
+body {
+	@apply min-h-screen text-white font-base leading-base flex flex-col;
+	font-size: 14px;
+	background-color: #17171f;
+}
+
+main {
+	flex: 1;
+}

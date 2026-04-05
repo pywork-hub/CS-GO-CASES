@@ -1,0 +1,129 @@
+.form {
+	@apply flex flex-col gap-6;
+	padding: 45px 38px;
+	border-radius: 10px;
+	background-color: #1b1b25;
+}
+.field {
+	@apply h-14 px-5;
+	font-size: 15px;
+	border-radius: 8px;
+	background-color: #252534;
+
+	&:hover,
+	&:focus-within {
+		background-color: #23232f;
+	}
+
+	> input::placeholder {
+		@apply opacity-100;
+		color: #5c5c68;
+	}
+}
+.minimum,
+.balance {
+	@apply uppercase font-extrabold;
+	font-size: 12px;
+	color: #6d6d84;
+}
+.minimum > span {
+	@apply text-white;
+}
+.balance > span {
+	color: #f3a45d;
+}
+.button {
+	@apply w-full uppercase font-extrabold flex items-center justify-center gap-2.5 transition-colors;
+	height: 60px;
+	border-radius: 8px;
+	background-color: #f3a45d;
+	color: #413327;
+
+	&.disabled {
+		@apply cursor-not-allowed;
+		background-color: #916642;
+		color: #553f2d;
+	}
+
+	&:not(.disabled):hover {
+		background-color: #fac26f;
+		color: #735236;
+	}
+
+	> svg {
+		@apply w-6 h-6;
+		fill: #553f2d;
+	}
+}
+.loader {
+	@apply w-6 h-6;
+	border-width: 3px;
+}
+
+@media (max-width: 1600px) {
+	.form {
+		@apply gap-5;
+		padding: 30px;
+	}
+	.field {
+		@apply px-4 gap-3;
+		height: 54px;
+		font-size: 14px;
+	}
+	.minimum,
+	.balance {
+		font-size: 11px;
+	}
+	.button {
+		font-size: 13px;
+	}
+}
+
+@media (max-width: 900px) {
+	.form {
+		@apply gap-4;
+		padding: 27px 24px;
+		border-radius: 8px;
+	}
+	.field {
+		@apply px-3.5;
+		height: 50px;
+		font-size: 13px;
+
+		> svg {
+			@apply w-5 h-5;
+		}
+	}
+	.button {
+		@apply gap-2;
+		height: 56px;
+		font-size: 12px;
+
+		> svg {
+			@apply w-5 h-5;
+		}
+	}
+	.field,
+	.button {
+		border-radius: 6px;
+	}
+}
+
+@media (max-width: 600px) {
+	.form {
+		@apply gap-3;
+		padding: 20px 17px;
+	}
+	.minimum,
+	.balance {
+		font-size: 10px;
+	}
+	.button {
+		font-size: 11px;
+		height: 50px;
+	}
+	.field,
+	.button {
+		height: 46px;
+	}
+}

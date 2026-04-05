@@ -1,0 +1,167 @@
+.promocode {
+	@apply flex flex-col gap-4;
+	padding: 45px 38px;
+	border-radius: 10px;
+	background-color: #1b1b25;
+}
+.banner {
+	@apply animate-fade relative pl-6 flex flex-col items-start justify-center gap-2 border;
+	height: 90px;
+	border-radius: 10px;
+	border-color: #26443c;
+	background: linear-gradient(270deg, #183f36, #202930);
+}
+.heading {
+	@apply uppercase font-extrabold;
+	font-size: 15px;
+}
+.bonus {
+	@apply uppercase font-bold;
+	font-size: 11px;
+	color: #64ce82;
+}
+.preview {
+	@apply w-full h-full absolute top-0 bottom-0 right-0 flex justify-end;
+
+	> img:first-child {
+		@apply right-0;
+		width: auto !important;
+		left: auto !important;
+	}
+
+	> img:last-child {
+		@apply absolute bottom-0;
+	}
+}
+.form {
+	@apply flex gap-1;
+}
+.field {
+	@apply h-14 px-5;
+	font-size: 15px;
+	border-radius: 8px;
+	background-color: #252534;
+
+	&:hover,
+	&:focus-within {
+		background-color: #23232f;
+	}
+
+	> input::placeholder {
+		@apply opacity-100;
+		color: #5c5c68;
+	}
+}
+.button {
+	@apply uppercase font-extrabold flex items-center justify-center transition-colors;
+	min-width: 120px;
+	font-size: 11px;
+	border-radius: 8px;
+	background-color: #64ce82;
+	color: #272735;
+
+	&.disabled {
+		@apply cursor-not-allowed;
+		background-color: #2f5641;
+	}
+
+	&:not(.disabled):hover {
+		background-color: #81dd9b;
+		color: #272735;
+	}
+}
+.loader {
+	@apply w-5 h-5;
+	border-width: 2px;
+}
+
+@media (max-width: 1600px) {
+	.banner {
+		@apply gap-1.5 pl-5;
+		height: 84px;
+	}
+	.preview > img:last-child {
+		width: 233px;
+		height: 106px;
+	}
+	.promocode {
+		padding: 34px 30px;
+	}
+	.heading {
+		font-size: 14px;
+	}
+	.bonus {
+		font-size: 10px;
+	}
+	.field {
+		@apply px-4 gap-3;
+		height: 54px;
+		font-size: 14px;
+	}
+}
+
+@media (max-width: 900px) {
+	.promocode {
+		padding: 27px 24px;
+		border-radius: 8px;
+	}
+	.banner {
+		height: 76px;
+		border-radius: 8px;
+	}
+	.heading {
+		font-size: 13px;
+	}
+	.preview > img:last-child {
+		width: 198px;
+		height: 90px;
+	}
+	.field {
+		@apply px-3.5;
+		height: 50px;
+		font-size: 13px;
+
+		> svg {
+			@apply w-5 h-5;
+		}
+	}
+	.banner,
+	.field,
+	.button {
+		border-radius: 6px;
+	}
+}
+
+@media (max-width: 600px) {
+	.promocode {
+		@apply gap-2.5;
+		padding: 20px 17px;
+	}
+	.preview > img:last-child {
+		width: 154px;
+		height: 70px;
+	}
+	.banner {
+		@apply pl-3.5 gap-1;
+		height: 60px;
+	}
+	.heading {
+		font-size: 11px;
+	}
+	.bonus {
+		font-size: 9px;
+	}
+	.form {
+		@apply flex-col gap-2.5;
+	}
+	.field,
+	.button {
+		height: 46px;
+	}
+}
+
+@media (max-width: 360px) {
+	.preview {
+		@apply hidden;
+	}
+}
